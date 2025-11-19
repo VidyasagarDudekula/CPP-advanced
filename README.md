@@ -123,14 +123,6 @@ g++ -std=c++17 -pthread -Wall -Wextra -o output file.cpp
 g++ -std=c++17 -O3 -Wall -Wextra -o output file.cpp
 ```
 
-## 📖 Resources
-
-- C++ Core Guidelines: https://isocpp.github.io/CppCoreGuidelines/
-- Effective Modern C++ by Scott Meyers
-- C++ Concurrency in Action by Anthony Williams
-
----
-
 **Status:** 🚧 Active Development  
 **Last Updated:** November 2025
 
